@@ -1,0 +1,4 @@
+001,2023-01-01,John Doe,Laptop,2,1500
+002,2023-01-01,Jane Smith,Smartphone,1,800
+003,2023-01-02,John Doe,Smartphone,2,800
+004,2023-01-03,Alice Johnson,Tablet,1,600

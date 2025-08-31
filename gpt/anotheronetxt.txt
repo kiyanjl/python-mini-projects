@@ -1,0 +1,4 @@
+Conference;2024-06-15
+Workshop;2023-12-10
+Seminar;2025-01-20
+Hackathon;2024-03-01

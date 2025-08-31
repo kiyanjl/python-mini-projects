@@ -1,0 +1,5 @@
+Cleaning,15/08/2018,50
+Washing,12/09/2019,20
+Polishing,25/08/2018,50
+Head check,07/23/2017,200
+Cylinder check,17/09/2019,150

@@ -1,0 +1,2 @@
+Distribution,Parameters,Anderson-Darling Statistic,Critical Values,Test Result
+Gumbel,"(np.float64(166.41487694517585), 102.73869444833578)",1.0367528147532816,[0.455 0.611 0.726 0.841 0.996],Fail

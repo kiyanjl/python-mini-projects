@@ -1,0 +1,4 @@
+John Doe;Room Rental;150.00;2023-11-25
+Jane Smith;Room Rental;35.50;2023-11-26
+Michael Johnson;Conference Room Rental;200.00;2023-11-27
+Emily Davis;Spa Treatment;75.00;2023-11-28

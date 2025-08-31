@@ -1,0 +1,6 @@
+Turin;Santhia
+Turin;Milan
+Santhia;Magenta
+Bologna;Magenta
+Santhia;Rho
+Chivasso;Venice

@@ -1,0 +1,1001 @@
+datetime,city,state,country,shape,duration (seconds),comments
+2000-01-01,Sydney,BC,Brazil,unknown,1244,Mysterious lights in the sky
+2000-01-02,London,NS,Australia,triangle,903,Mysterious lights in the sky
+2000-01-03,Berlin,CA,France,rectangle,163,Mysterious lights in the sky
+2000-01-04,Sydney,CA,Mexico,light,1975,Mysterious lights in the sky
+2000-01-05,Toronto,CA,Mexico,fireball,3292,Mysterious lights in the sky
+2000-01-06,Rio de Janeiro,ON,UK,fireball,270,Mysterious lights in the sky
+2000-01-07,Berlin,FL,Mexico,triangle,632,Mysterious lights in the sky
+2000-01-08,Berlin,ON,Brazil,circle,906,Mysterious lights in the sky
+2000-01-09,Sydney,FL,Germany,light,3472,Mysterious lights in the sky
+2000-01-10,Los Angeles,QC,USA,fireball,3254,Mysterious lights in the sky
+2000-01-11,Toronto,ON,Brazil,triangle,2015,Mysterious lights in the sky
+2000-01-12,Sydney,ON,Germany,unknown,1642,Mysterious lights in the sky
+2000-01-13,Toronto,BC,France,fireball,205,Mysterious lights in the sky
+2000-01-14,Toronto,TX,Mexico,cigar,582,Mysterious lights in the sky
+2000-01-15,Rio de Janeiro,ON,France,light,1580,Mysterious lights in the sky
+2000-01-16,Berlin,BC,Mexico,light,841,Mysterious lights in the sky
+2000-01-17,London,NY,USA,cigar,1837,Mysterious lights in the sky
+2000-01-18,Rio de Janeiro,TX,Canada,disk,1252,Mysterious lights in the sky
+2000-01-19,Rio de Janeiro,QC,USA,unknown,1720,Mysterious lights in the sky
+2000-01-20,Toronto,ON,Australia,cigar,1643,Mysterious lights in the sky
+2000-01-21,Paris,NS,Brazil,rectangle,2644,Mysterious lights in the sky
+2000-01-22,Berlin,CA,UK,rectangle,2298,Mysterious lights in the sky
+2000-01-23,Los Angeles,NY,Canada,triangle,875,Mysterious lights in the sky
+2000-01-24,Rio de Janeiro,NY,USA,light,1465,Mysterious lights in the sky
+2000-01-25,London,QC,Germany,disk,2244,Mysterious lights in the sky
+2000-01-26,Paris,BC,Canada,disk,690,Mysterious lights in the sky
+2000-01-27,Paris,NY,Brazil,fireball,2011,Mysterious lights in the sky
+2000-01-28,Los Angeles,TX,Mexico,fireball,3591,Mysterious lights in the sky
+2000-01-29,Rio de Janeiro,ON,Canada,cigar,3142,Mysterious lights in the sky
+2000-01-30,London,ON,Mexico,disk,2687,Mysterious lights in the sky
+2000-01-31,Berlin,NS,Brazil,cigar,1423,Mysterious lights in the sky
+2000-02-01,New York,QC,USA,unknown,2002,Mysterious lights in the sky
+2000-02-02,London,CA,Brazil,cigar,672,Mysterious lights in the sky
+2000-02-03,Los Angeles,BC,Canada,fireball,3275,Mysterious lights in the sky
+2000-02-04,Paris,CA,Germany,light,1172,Mysterious lights in the sky
+2000-02-05,Berlin,NY,France,cigar,1496,Mysterious lights in the sky
+2000-02-06,London,QC,Canada,circle,944,Mysterious lights in the sky
+2000-02-07,New York,NS,Brazil,light,2247,Mysterious lights in the sky
+2000-02-08,New York,CA,France,disk,1450,Mysterious lights in the sky
+2000-02-09,Toronto,TX,Brazil,disk,2540,Mysterious lights in the sky
+2000-02-10,Toronto,ON,Germany,cigar,896,Mysterious lights in the sky
+2000-02-11,Sydney,NY,Brazil,light,2190,Mysterious lights in the sky
+2000-02-12,Los Angeles,NS,USA,fireball,1337,Mysterious lights in the sky
+2000-02-13,Rio de Janeiro,CA,UK,fireball,165,Mysterious lights in the sky
+2000-02-14,London,BC,Mexico,rectangle,2362,Mysterious lights in the sky
+2000-02-15,London,TX,Mexico,disk,2069,Mysterious lights in the sky
+2000-02-16,Rio de Janeiro,TX,Canada,triangle,1106,Mysterious lights in the sky
+2000-02-17,Sydney,CA,UK,rectangle,3203,Mysterious lights in the sky
+2000-02-18,Paris,ON,Brazil,fireball,1754,Mysterious lights in the sky
+2000-02-19,Paris,CA,Germany,light,3032,Mysterious lights in the sky
+2000-02-20,Sydney,NY,Canada,unknown,2353,Mysterious lights in the sky
+2000-02-21,Paris,CA,Brazil,fireball,1939,Mysterious lights in the sky
+2000-02-22,Toronto,TX,France,light,371,Mysterious lights in the sky
+2000-02-23,London,NS,Australia,rectangle,1881,Mysterious lights in the sky
+2000-02-24,Sydney,CA,Brazil,disk,853,Mysterious lights in the sky
+2000-02-25,London,ON,UK,fireball,384,Mysterious lights in the sky
+2000-02-26,Rio de Janeiro,QC,Canada,cigar,1932,Mysterious lights in the sky
+2000-02-27,New York,NS,UK,light,2493,Mysterious lights in the sky
+2000-02-28,Toronto,BC,Canada,disk,425,Mysterious lights in the sky
+2000-02-29,Berlin,FL,Brazil,unknown,2209,Mysterious lights in the sky
+2000-03-01,Toronto,CA,USA,unknown,3250,Mysterious lights in the sky
+2000-03-02,Sydney,ON,France,triangle,629,Mysterious lights in the sky
+2000-03-03,Berlin,NS,Brazil,light,895,Mysterious lights in the sky
+2000-03-04,New York,ON,Mexico,rectangle,2538,Mysterious lights in the sky
+2000-03-05,Sydney,BC,UK,triangle,3065,Mysterious lights in the sky
+2000-03-06,Los Angeles,TX,Australia,triangle,2375,Mysterious lights in the sky
+2000-03-07,London,ON,Australia,circle,598,Mysterious lights in the sky
+2000-03-08,New York,NS,Germany,fireball,3063,Mysterious lights in the sky
+2000-03-09,London,ON,Canada,light,2337,Mysterious lights in the sky
+2000-03-10,Paris,ON,UK,triangle,593,Mysterious lights in the sky
+2000-03-11,Los Angeles,ON,Germany,circle,1688,Mysterious lights in the sky
+2000-03-12,Los Angeles,NY,UK,rectangle,573,Mysterious lights in the sky
+2000-03-13,New York,NY,Mexico,disk,3426,Mysterious lights in the sky
+2000-03-14,Los Angeles,TX,Canada,cigar,2076,Mysterious lights in the sky
+2000-03-15,Berlin,CA,Brazil,cigar,3002,Mysterious lights in the sky
+2000-03-16,Los Angeles,ON,Brazil,light,2091,Mysterious lights in the sky
+2000-03-17,London,BC,Australia,triangle,1705,Mysterious lights in the sky
+2000-03-18,London,CA,Brazil,cigar,2471,Mysterious lights in the sky
+2000-03-19,Sydney,BC,Brazil,fireball,177,Mysterious lights in the sky
+2000-03-20,London,CA,Mexico,cigar,529,Mysterious lights in the sky
+2000-03-21,Sydney,TX,USA,cigar,1634,Mysterious lights in the sky
+2000-03-22,London,ON,Australia,cigar,966,Mysterious lights in the sky
+2000-03-23,Berlin,ON,Germany,unknown,1518,Mysterious lights in the sky
+2000-03-24,Rio de Janeiro,FL,France,circle,198,Mysterious lights in the sky
+2000-03-25,Sydney,BC,USA,triangle,2658,Mysterious lights in the sky
+2000-03-26,Toronto,CA,Germany,fireball,2890,Mysterious lights in the sky
+2000-03-27,Paris,CA,Canada,triangle,853,Mysterious lights in the sky
+2000-03-28,New York,QC,USA,unknown,3589,Mysterious lights in the sky
+2000-03-29,London,QC,Mexico,light,1538,Mysterious lights in the sky
+2000-03-30,Los Angeles,NY,Germany,light,2070,Mysterious lights in the sky
+2000-03-31,Rio de Janeiro,FL,Canada,light,3184,Mysterious lights in the sky
+2000-04-01,London,NS,Australia,rectangle,1081,Mysterious lights in the sky
+2000-04-02,Los Angeles,QC,France,cigar,3138,Mysterious lights in the sky
+2000-04-03,Paris,NS,Canada,rectangle,2890,Mysterious lights in the sky
+2000-04-04,Paris,NY,Brazil,circle,98,Mysterious lights in the sky
+2000-04-05,Paris,NY,UK,light,3216,Mysterious lights in the sky
+2000-04-06,Los Angeles,NY,Canada,unknown,1904,Mysterious lights in the sky
+2000-04-07,London,BC,Canada,fireball,435,Mysterious lights in the sky
+2000-04-08,Paris,BC,France,triangle,637,Mysterious lights in the sky
+2000-04-09,Berlin,TX,UK,cigar,3158,Mysterious lights in the sky
+2000-04-10,Sydney,TX,Brazil,disk,588,Mysterious lights in the sky
+2000-04-11,Los Angeles,NY,Germany,fireball,344,Mysterious lights in the sky
+2000-04-12,Los Angeles,FL,Germany,cigar,1318,Mysterious lights in the sky
+2000-04-13,London,CA,Canada,rectangle,1980,Mysterious lights in the sky
+2000-04-14,Los Angeles,BC,Mexico,rectangle,571,Mysterious lights in the sky
+2000-04-15,Los Angeles,FL,Mexico,fireball,611,Mysterious lights in the sky
+2000-04-16,Paris,ON,UK,rectangle,1728,Mysterious lights in the sky
+2000-04-17,London,BC,UK,light,2291,Mysterious lights in the sky
+2000-04-18,Paris,BC,Brazil,circle,1855,Mysterious lights in the sky
+2000-04-19,Sydney,TX,France,triangle,2609,Mysterious lights in the sky
+2000-04-20,Rio de Janeiro,CA,Australia,circle,960,Mysterious lights in the sky
+2000-04-21,Sydney,CA,Germany,cigar,2080,Mysterious lights in the sky
+2000-04-22,Rio de Janeiro,QC,France,triangle,2439,Mysterious lights in the sky
+2000-04-23,Paris,NS,USA,unknown,2325,Mysterious lights in the sky
+2000-04-24,Sydney,NS,Germany,triangle,532,Mysterious lights in the sky
+2000-04-25,London,NS,France,circle,1178,Mysterious lights in the sky
+2000-04-26,New York,NS,Germany,fireball,2431,Mysterious lights in the sky
+2000-04-27,Paris,ON,Australia,triangle,1092,Mysterious lights in the sky
+2000-04-28,Rio de Janeiro,ON,USA,unknown,1902,Mysterious lights in the sky
+2000-04-29,Berlin,BC,Mexico,unknown,884,Mysterious lights in the sky
+2000-04-30,Rio de Janeiro,NY,Mexico,unknown,2262,Mysterious lights in the sky
+2000-05-01,Berlin,TX,Australia,circle,1679,Mysterious lights in the sky
+2000-05-02,Los Angeles,TX,Brazil,triangle,2424,Mysterious lights in the sky
+2000-05-03,Sydney,NS,USA,disk,2792,Mysterious lights in the sky
+2000-05-04,Berlin,BC,Canada,fireball,2261,Mysterious lights in the sky
+2000-05-05,Rio de Janeiro,QC,France,light,2127,Mysterious lights in the sky
+2000-05-06,Los Angeles,FL,USA,triangle,1750,Mysterious lights in the sky
+2000-05-07,New York,NY,Brazil,unknown,2676,Mysterious lights in the sky
+2000-05-08,London,BC,Brazil,disk,2652,Mysterious lights in the sky
+2000-05-09,London,NY,Australia,light,782,Mysterious lights in the sky
+2000-05-10,London,NY,Germany,light,3453,Mysterious lights in the sky
+2000-05-11,Berlin,NY,USA,cigar,3049,Mysterious lights in the sky
+2000-05-12,New York,BC,France,triangle,2728,Mysterious lights in the sky
+2000-05-13,Berlin,NS,USA,circle,2106,Mysterious lights in the sky
+2000-05-14,Sydney,TX,UK,triangle,3098,Mysterious lights in the sky
+2000-05-15,Berlin,TX,Germany,disk,881,Mysterious lights in the sky
+2000-05-16,New York,NS,France,light,447,Mysterious lights in the sky
+2000-05-17,New York,NY,Mexico,triangle,2114,Mysterious lights in the sky
+2000-05-18,Sydney,FL,France,circle,1784,Mysterious lights in the sky
+2000-05-19,New York,CA,Canada,cigar,1278,Mysterious lights in the sky
+2000-05-20,Rio de Janeiro,BC,Australia,triangle,1992,Mysterious lights in the sky
+2000-05-21,New York,CA,Canada,fireball,1068,Mysterious lights in the sky
+2000-05-22,London,QC,France,cigar,3169,Mysterious lights in the sky
+2000-05-23,Rio de Janeiro,NS,Germany,circle,1578,Mysterious lights in the sky
+2000-05-24,Rio de Janeiro,FL,USA,disk,1012,Mysterious lights in the sky
+2000-05-25,Sydney,BC,Mexico,light,2275,Mysterious lights in the sky
+2000-05-26,Toronto,NS,USA,triangle,774,Mysterious lights in the sky
+2000-05-27,Toronto,NY,Germany,circle,2727,Mysterious lights in the sky
+2000-05-28,New York,TX,France,cigar,3508,Mysterious lights in the sky
+2000-05-29,Rio de Janeiro,CA,Brazil,fireball,1815,Mysterious lights in the sky
+2000-05-30,Toronto,ON,USA,circle,2649,Mysterious lights in the sky
+2000-05-31,Toronto,ON,Brazil,rectangle,2427,Mysterious lights in the sky
+2000-06-01,New York,FL,USA,unknown,1202,Mysterious lights in the sky
+2000-06-02,Toronto,NY,USA,fireball,1451,Mysterious lights in the sky
+2000-06-03,Berlin,QC,Mexico,cigar,2757,Mysterious lights in the sky
+2000-06-04,Los Angeles,CA,Australia,disk,307,Mysterious lights in the sky
+2000-06-05,Sydney,NY,Australia,light,779,Mysterious lights in the sky
+2000-06-06,Los Angeles,CA,UK,cigar,2552,Mysterious lights in the sky
+2000-06-07,New York,FL,Canada,unknown,2316,Mysterious lights in the sky
+2000-06-08,London,FL,Germany,disk,8,Mysterious lights in the sky
+2000-06-09,Sydney,QC,Germany,triangle,2556,Mysterious lights in the sky
+2000-06-10,New York,ON,Germany,circle,476,Mysterious lights in the sky
+2000-06-11,Rio de Janeiro,NY,UK,rectangle,1321,Mysterious lights in the sky
+2000-06-12,London,BC,Australia,fireball,2212,Mysterious lights in the sky
+2000-06-13,Los Angeles,ON,France,fireball,485,Mysterious lights in the sky
+2000-06-14,New York,NY,Brazil,circle,3144,Mysterious lights in the sky
+2000-06-15,Rio de Janeiro,ON,Mexico,rectangle,2615,Mysterious lights in the sky
+2000-06-16,Sydney,BC,Brazil,circle,905,Mysterious lights in the sky
+2000-06-17,Sydney,TX,France,triangle,559,Mysterious lights in the sky
+2000-06-18,Paris,TX,Mexico,unknown,1968,Mysterious lights in the sky
+2000-06-19,Rio de Janeiro,QC,UK,disk,2286,Mysterious lights in the sky
+2000-06-20,Berlin,TX,France,cigar,1128,Mysterious lights in the sky
+2000-06-21,Toronto,TX,Germany,fireball,1234,Mysterious lights in the sky
+2000-06-22,London,NS,Canada,triangle,2602,Mysterious lights in the sky
+2000-06-23,Rio de Janeiro,CA,USA,disk,2876,Mysterious lights in the sky
+2000-06-24,Paris,NS,Brazil,triangle,468,Mysterious lights in the sky
+2000-06-25,Toronto,NS,Australia,rectangle,3526,Mysterious lights in the sky
+2000-06-26,Toronto,QC,Australia,fireball,3340,Mysterious lights in the sky
+2000-06-27,New York,NS,UK,cigar,2434,Mysterious lights in the sky
+2000-06-28,Toronto,TX,Mexico,circle,2823,Mysterious lights in the sky
+2000-06-29,Berlin,BC,Australia,circle,848,Mysterious lights in the sky
+2000-06-30,Sydney,QC,Germany,disk,2435,Mysterious lights in the sky
+2000-07-01,Paris,QC,Brazil,cigar,2925,Mysterious lights in the sky
+2000-07-02,Toronto,FL,France,unknown,259,Mysterious lights in the sky
+2000-07-03,New York,QC,Germany,light,283,Mysterious lights in the sky
+2000-07-04,Berlin,FL,UK,rectangle,1650,Mysterious lights in the sky
+2000-07-05,Los Angeles,QC,Germany,disk,1899,Mysterious lights in the sky
+2000-07-06,Sydney,CA,France,light,40,Mysterious lights in the sky
+2000-07-07,Sydney,TX,Canada,triangle,2534,Mysterious lights in the sky
+2000-07-08,Paris,QC,UK,rectangle,2977,Mysterious lights in the sky
+2000-07-09,Sydney,TX,Canada,triangle,2268,Mysterious lights in the sky
+2000-07-10,Toronto,TX,USA,unknown,3201,Mysterious lights in the sky
+2000-07-11,New York,ON,Canada,cigar,1015,Mysterious lights in the sky
+2000-07-12,Sydney,QC,USA,fireball,3072,Mysterious lights in the sky
+2000-07-13,Sydney,NY,USA,rectangle,3592,Mysterious lights in the sky
+2000-07-14,Los Angeles,ON,Canada,light,613,Mysterious lights in the sky
+2000-07-15,Los Angeles,NY,UK,unknown,2976,Mysterious lights in the sky
+2000-07-16,London,TX,Mexico,fireball,1916,Mysterious lights in the sky
+2000-07-17,Berlin,TX,France,circle,688,Mysterious lights in the sky
+2000-07-18,Toronto,ON,Germany,light,613,Mysterious lights in the sky
+2000-07-19,Sydney,ON,Germany,disk,2308,Mysterious lights in the sky
+2000-07-20,Rio de Janeiro,NY,France,circle,3038,Mysterious lights in the sky
+2000-07-21,Sydney,FL,Brazil,unknown,3014,Mysterious lights in the sky
+2000-07-22,New York,NY,Brazil,circle,2414,Mysterious lights in the sky
+2000-07-23,London,ON,USA,disk,1782,Mysterious lights in the sky
+2000-07-24,Berlin,BC,USA,rectangle,1811,Mysterious lights in the sky
+2000-07-25,Rio de Janeiro,ON,UK,circle,2592,Mysterious lights in the sky
+2000-07-26,London,BC,Australia,cigar,2697,Mysterious lights in the sky
+2000-07-27,Paris,CA,Canada,light,1548,Mysterious lights in the sky
+2000-07-28,Berlin,ON,USA,fireball,1931,Mysterious lights in the sky
+2000-07-29,Sydney,CA,Germany,circle,2862,Mysterious lights in the sky
+2000-07-30,Sydney,FL,UK,light,3088,Mysterious lights in the sky
+2000-07-31,Berlin,NY,Canada,triangle,1153,Mysterious lights in the sky
+2000-08-01,Sydney,BC,UK,light,575,Mysterious lights in the sky
+2000-08-02,Toronto,NY,Canada,fireball,3181,Mysterious lights in the sky
+2000-08-03,Berlin,CA,Canada,light,1911,Mysterious lights in the sky
+2000-08-04,London,BC,France,disk,1013,Mysterious lights in the sky
+2000-08-05,Berlin,NY,USA,unknown,670,Mysterious lights in the sky
+2000-08-06,Rio de Janeiro,ON,Mexico,fireball,269,Mysterious lights in the sky
+2000-08-07,Sydney,TX,UK,unknown,3234,Mysterious lights in the sky
+2000-08-08,Toronto,CA,Mexico,rectangle,1284,Mysterious lights in the sky
+2000-08-09,Toronto,NY,UK,unknown,924,Mysterious lights in the sky
+2000-08-10,Paris,CA,France,triangle,1126,Mysterious lights in the sky
+2000-08-11,London,NS,Germany,disk,1530,Mysterious lights in the sky
+2000-08-12,Los Angeles,CA,Mexico,rectangle,1759,Mysterious lights in the sky
+2000-08-13,Los Angeles,BC,Germany,light,1595,Mysterious lights in the sky
+2000-08-14,Berlin,NS,Brazil,fireball,247,Mysterious lights in the sky
+2000-08-15,Paris,QC,USA,triangle,1561,Mysterious lights in the sky
+2000-08-16,New York,BC,USA,disk,2179,Mysterious lights in the sky
+2000-08-17,Berlin,TX,Australia,rectangle,2401,Mysterious lights in the sky
+2000-08-18,Paris,NS,France,rectangle,2244,Mysterious lights in the sky
+2000-08-19,London,QC,Germany,triangle,1940,Mysterious lights in the sky
+2000-08-20,London,ON,Canada,cigar,930,Mysterious lights in the sky
+2000-08-21,London,CA,UK,light,3454,Mysterious lights in the sky
+2000-08-22,London,NY,USA,triangle,3070,Mysterious lights in the sky
+2000-08-23,London,FL,Mexico,rectangle,2693,Mysterious lights in the sky
+2000-08-24,Paris,CA,UK,circle,227,Mysterious lights in the sky
+2000-08-25,Paris,QC,UK,disk,2749,Mysterious lights in the sky
+2000-08-26,Toronto,CA,Australia,triangle,3548,Mysterious lights in the sky
+2000-08-27,Rio de Janeiro,TX,Germany,cigar,3549,Mysterious lights in the sky
+2000-08-28,Los Angeles,ON,USA,rectangle,265,Mysterious lights in the sky
+2000-08-29,Sydney,FL,UK,light,1396,Mysterious lights in the sky
+2000-08-30,London,NS,USA,unknown,3558,Mysterious lights in the sky
+2000-08-31,New York,NS,Canada,rectangle,1458,Mysterious lights in the sky
+2000-09-01,Sydney,NS,Australia,light,646,Mysterious lights in the sky
+2000-09-02,Paris,QC,Canada,triangle,2259,Mysterious lights in the sky
+2000-09-03,New York,BC,USA,light,3449,Mysterious lights in the sky
+2000-09-04,New York,BC,Brazil,fireball,1419,Mysterious lights in the sky
+2000-09-05,New York,NY,Mexico,fireball,1474,Mysterious lights in the sky
+2000-09-06,Toronto,FL,USA,fireball,2991,Mysterious lights in the sky
+2000-09-07,Paris,NS,Germany,cigar,1388,Mysterious lights in the sky
+2000-09-08,New York,BC,UK,cigar,1900,Mysterious lights in the sky
+2000-09-09,London,QC,UK,circle,2505,Mysterious lights in the sky
+2000-09-10,Berlin,NY,Canada,cigar,2773,Mysterious lights in the sky
+2000-09-11,New York,ON,Mexico,unknown,1250,Mysterious lights in the sky
+2000-09-12,Toronto,NY,Australia,triangle,982,Mysterious lights in the sky
+2000-09-13,Sydney,BC,Brazil,rectangle,1155,Mysterious lights in the sky
+2000-09-14,Paris,TX,France,rectangle,588,Mysterious lights in the sky
+2000-09-15,Rio de Janeiro,QC,Mexico,circle,476,Mysterious lights in the sky
+2000-09-16,Toronto,TX,UK,cigar,1822,Mysterious lights in the sky
+2000-09-17,New York,NS,Germany,unknown,986,Mysterious lights in the sky
+2000-09-18,Paris,TX,Mexico,light,3349,Mysterious lights in the sky
+2000-09-19,Berlin,NS,Canada,circle,2204,Mysterious lights in the sky
+2000-09-20,New York,NS,Canada,unknown,1242,Mysterious lights in the sky
+2000-09-21,Toronto,BC,France,light,190,Mysterious lights in the sky
+2000-09-22,Los Angeles,TX,Germany,unknown,1441,Mysterious lights in the sky
+2000-09-23,London,NS,Australia,light,981,Mysterious lights in the sky
+2000-09-24,Rio de Janeiro,FL,Mexico,disk,1699,Mysterious lights in the sky
+2000-09-25,Sydney,ON,Germany,unknown,1716,Mysterious lights in the sky
+2000-09-26,Toronto,NY,Australia,rectangle,2594,Mysterious lights in the sky
+2000-09-27,Paris,NY,Germany,fireball,41,Mysterious lights in the sky
+2000-09-28,Rio de Janeiro,BC,Germany,cigar,2355,Mysterious lights in the sky
+2000-09-29,Rio de Janeiro,TX,USA,light,943,Mysterious lights in the sky
+2000-09-30,Rio de Janeiro,TX,Canada,disk,338,Mysterious lights in the sky
+2000-10-01,New York,NS,Mexico,unknown,1338,Mysterious lights in the sky
+2000-10-02,London,QC,Germany,rectangle,1099,Mysterious lights in the sky
+2000-10-03,New York,CA,Mexico,fireball,3001,Mysterious lights in the sky
+2000-10-04,Paris,NS,France,light,2327,Mysterious lights in the sky
+2000-10-05,New York,ON,Germany,unknown,3248,Mysterious lights in the sky
+2000-10-06,Los Angeles,FL,UK,unknown,896,Mysterious lights in the sky
+2000-10-07,London,NY,Canada,light,2321,Mysterious lights in the sky
+2000-10-08,London,NS,UK,circle,2885,Mysterious lights in the sky
+2000-10-09,Paris,CA,Mexico,circle,2668,Mysterious lights in the sky
+2000-10-10,Sydney,CA,Mexico,rectangle,1675,Mysterious lights in the sky
+2000-10-11,Los Angeles,NS,Canada,fireball,2910,Mysterious lights in the sky
+2000-10-12,Toronto,BC,Mexico,light,931,Mysterious lights in the sky
+2000-10-13,New York,NY,UK,rectangle,289,Mysterious lights in the sky
+2000-10-14,Berlin,BC,Germany,rectangle,724,Mysterious lights in the sky
+2000-10-15,New York,FL,Germany,triangle,2941,Mysterious lights in the sky
+2000-10-16,Rio de Janeiro,CA,USA,unknown,2320,Mysterious lights in the sky
+2000-10-17,New York,CA,France,cigar,1954,Mysterious lights in the sky
+2000-10-18,Toronto,ON,Mexico,unknown,1090,Mysterious lights in the sky
+2000-10-19,New York,FL,UK,circle,483,Mysterious lights in the sky
+2000-10-20,Los Angeles,CA,Mexico,fireball,936,Mysterious lights in the sky
+2000-10-21,Los Angeles,FL,Mexico,unknown,2296,Mysterious lights in the sky
+2000-10-22,London,NY,Australia,light,156,Mysterious lights in the sky
+2000-10-23,Paris,TX,USA,rectangle,1071,Mysterious lights in the sky
+2000-10-24,Sydney,CA,UK,light,1959,Mysterious lights in the sky
+2000-10-25,Berlin,ON,UK,triangle,2502,Mysterious lights in the sky
+2000-10-26,Rio de Janeiro,NY,Mexico,fireball,2249,Mysterious lights in the sky
+2000-10-27,New York,NS,USA,rectangle,1684,Mysterious lights in the sky
+2000-10-28,New York,FL,Germany,light,124,Mysterious lights in the sky
+2000-10-29,Toronto,NS,UK,circle,2049,Mysterious lights in the sky
+2000-10-30,Paris,BC,Germany,cigar,968,Mysterious lights in the sky
+2000-10-31,Los Angeles,NY,USA,triangle,855,Mysterious lights in the sky
+2000-11-01,Berlin,NS,Germany,fireball,640,Mysterious lights in the sky
+2000-11-02,London,QC,Canada,triangle,2239,Mysterious lights in the sky
+2000-11-03,Los Angeles,QC,Australia,circle,1603,Mysterious lights in the sky
+2000-11-04,Rio de Janeiro,CA,Brazil,fireball,2564,Mysterious lights in the sky
+2000-11-05,Paris,FL,UK,triangle,442,Mysterious lights in the sky
+2000-11-06,Rio de Janeiro,TX,France,disk,1945,Mysterious lights in the sky
+2000-11-07,Sydney,NY,Australia,circle,1839,Mysterious lights in the sky
+2000-11-08,London,CA,Brazil,circle,1830,Mysterious lights in the sky
+2000-11-09,Sydney,ON,Germany,circle,2191,Mysterious lights in the sky
+2000-11-10,Toronto,BC,UK,disk,3263,Mysterious lights in the sky
+2000-11-11,Rio de Janeiro,FL,Germany,disk,533,Mysterious lights in the sky
+2000-11-12,Toronto,NY,Canada,light,2275,Mysterious lights in the sky
+2000-11-13,New York,QC,USA,rectangle,1337,Mysterious lights in the sky
+2000-11-14,Sydney,NY,UK,cigar,949,Mysterious lights in the sky
+2000-11-15,Paris,TX,Brazil,triangle,3374,Mysterious lights in the sky
+2000-11-16,Rio de Janeiro,QC,Brazil,light,2020,Mysterious lights in the sky
+2000-11-17,Berlin,TX,Canada,triangle,460,Mysterious lights in the sky
+2000-11-18,London,ON,Canada,cigar,3473,Mysterious lights in the sky
+2000-11-19,Los Angeles,BC,Mexico,rectangle,551,Mysterious lights in the sky
+2000-11-20,Paris,ON,UK,disk,393,Mysterious lights in the sky
+2000-11-21,Paris,CA,Germany,rectangle,1788,Mysterious lights in the sky
+2000-11-22,Toronto,CA,France,disk,845,Mysterious lights in the sky
+2000-11-23,Sydney,ON,Brazil,cigar,3279,Mysterious lights in the sky
+2000-11-24,Rio de Janeiro,BC,Brazil,rectangle,2258,Mysterious lights in the sky
+2000-11-25,Rio de Janeiro,ON,Canada,light,1139,Mysterious lights in the sky
+2000-11-26,New York,BC,Australia,fireball,646,Mysterious lights in the sky
+2000-11-27,New York,BC,Canada,light,3323,Mysterious lights in the sky
+2000-11-28,London,NS,France,triangle,2267,Mysterious lights in the sky
+2000-11-29,Toronto,QC,Germany,light,2455,Mysterious lights in the sky
+2000-11-30,Paris,FL,Germany,cigar,1467,Mysterious lights in the sky
+2000-12-01,Rio de Janeiro,BC,Australia,circle,1378,Mysterious lights in the sky
+2000-12-02,Berlin,TX,Brazil,triangle,2936,Mysterious lights in the sky
+2000-12-03,Toronto,BC,Canada,rectangle,2606,Mysterious lights in the sky
+2000-12-04,London,BC,Mexico,triangle,2598,Mysterious lights in the sky
+2000-12-05,London,BC,Germany,fireball,142,Mysterious lights in the sky
+2000-12-06,Toronto,NS,France,disk,2660,Mysterious lights in the sky
+2000-12-07,London,QC,UK,rectangle,501,Mysterious lights in the sky
+2000-12-08,Toronto,NS,USA,unknown,840,Mysterious lights in the sky
+2000-12-09,Los Angeles,CA,USA,triangle,2750,Mysterious lights in the sky
+2000-12-10,Toronto,NS,USA,rectangle,1683,Mysterious lights in the sky
+2000-12-11,Sydney,TX,Mexico,rectangle,1566,Mysterious lights in the sky
+2000-12-12,Toronto,TX,Brazil,rectangle,2047,Mysterious lights in the sky
+2000-12-13,London,NS,Canada,disk,1531,Mysterious lights in the sky
+2000-12-14,Rio de Janeiro,QC,Australia,unknown,596,Mysterious lights in the sky
+2000-12-15,Sydney,ON,Mexico,cigar,1905,Mysterious lights in the sky
+2000-12-16,London,FL,Mexico,light,281,Mysterious lights in the sky
+2000-12-17,New York,QC,Germany,rectangle,424,Mysterious lights in the sky
+2000-12-18,New York,NS,UK,circle,2904,Mysterious lights in the sky
+2000-12-19,Rio de Janeiro,BC,Mexico,cigar,270,Mysterious lights in the sky
+2000-12-20,Rio de Janeiro,NY,France,fireball,154,Mysterious lights in the sky
+2000-12-21,Sydney,FL,UK,disk,2662,Mysterious lights in the sky
+2000-12-22,Los Angeles,FL,France,triangle,1751,Mysterious lights in the sky
+2000-12-23,Rio de Janeiro,TX,Brazil,disk,662,Mysterious lights in the sky
+2000-12-24,New York,FL,Canada,triangle,1968,Mysterious lights in the sky
+2000-12-25,Toronto,NS,USA,disk,83,Mysterious lights in the sky
+2000-12-26,London,BC,Mexico,triangle,2995,Mysterious lights in the sky
+2000-12-27,New York,BC,Canada,rectangle,2947,Mysterious lights in the sky
+2000-12-28,New York,CA,Brazil,light,1450,Mysterious lights in the sky
+2000-12-29,Los Angeles,BC,Australia,triangle,1299,Mysterious lights in the sky
+2000-12-30,Sydney,QC,Australia,unknown,2332,Mysterious lights in the sky
+2000-12-31,Sydney,BC,Brazil,triangle,980,Mysterious lights in the sky
+2001-01-01,Paris,TX,France,circle,2221,Mysterious lights in the sky
+2001-01-02,Los Angeles,BC,Germany,triangle,3399,Mysterious lights in the sky
+2001-01-03,Toronto,CA,Germany,circle,3135,Mysterious lights in the sky
+2001-01-04,Sydney,NY,France,fireball,3145,Mysterious lights in the sky
+2001-01-05,London,NS,Australia,rectangle,2811,Mysterious lights in the sky
+2001-01-06,Rio de Janeiro,TX,Australia,circle,1660,Mysterious lights in the sky
+2001-01-07,Los Angeles,QC,Mexico,light,1399,Mysterious lights in the sky
+2001-01-08,Rio de Janeiro,NY,Australia,cigar,633,Mysterious lights in the sky
+2001-01-09,New York,TX,Canada,rectangle,1532,Mysterious lights in the sky
+2001-01-10,London,ON,Australia,circle,787,Mysterious lights in the sky
+2001-01-11,London,FL,UK,rectangle,2991,Mysterious lights in the sky
+2001-01-12,New York,ON,Mexico,unknown,3060,Mysterious lights in the sky
+2001-01-13,Los Angeles,BC,USA,rectangle,398,Mysterious lights in the sky
+2001-01-14,New York,NY,Australia,rectangle,1144,Mysterious lights in the sky
+2001-01-15,Rio de Janeiro,BC,France,fireball,934,Mysterious lights in the sky
+2001-01-16,Paris,FL,USA,light,1461,Mysterious lights in the sky
+2001-01-17,London,TX,Canada,disk,1853,Mysterious lights in the sky
+2001-01-18,Berlin,FL,France,disk,2724,Mysterious lights in the sky
+2001-01-19,Berlin,CA,USA,circle,2984,Mysterious lights in the sky
+2001-01-20,Rio de Janeiro,FL,France,rectangle,2513,Mysterious lights in the sky
+2001-01-21,Toronto,CA,Canada,circle,286,Mysterious lights in the sky
+2001-01-22,Sydney,FL,Mexico,fireball,265,Mysterious lights in the sky
+2001-01-23,New York,NS,UK,fireball,2368,Mysterious lights in the sky
+2001-01-24,New York,CA,Canada,triangle,2721,Mysterious lights in the sky
+2001-01-25,Toronto,NY,Canada,unknown,3448,Mysterious lights in the sky
+2001-01-26,Toronto,BC,France,fireball,2868,Mysterious lights in the sky
+2001-01-27,Rio de Janeiro,QC,Mexico,triangle,2137,Mysterious lights in the sky
+2001-01-28,Rio de Janeiro,BC,Brazil,light,1678,Mysterious lights in the sky
+2001-01-29,Toronto,ON,Germany,circle,1227,Mysterious lights in the sky
+2001-01-30,London,BC,Australia,cigar,821,Mysterious lights in the sky
+2001-01-31,Rio de Janeiro,TX,Australia,light,1763,Mysterious lights in the sky
+2001-02-01,Paris,NS,UK,fireball,3049,Mysterious lights in the sky
+2001-02-02,Rio de Janeiro,FL,UK,light,2382,Mysterious lights in the sky
+2001-02-03,New York,ON,Australia,light,2270,Mysterious lights in the sky
+2001-02-04,Rio de Janeiro,TX,Germany,unknown,41,Mysterious lights in the sky
+2001-02-05,London,TX,Australia,unknown,1732,Mysterious lights in the sky
+2001-02-06,Toronto,CA,Brazil,unknown,68,Mysterious lights in the sky
+2001-02-07,New York,BC,Germany,light,988,Mysterious lights in the sky
+2001-02-08,Rio de Janeiro,NY,UK,fireball,1800,Mysterious lights in the sky
+2001-02-09,London,QC,USA,cigar,2562,Mysterious lights in the sky
+2001-02-10,Paris,NY,France,rectangle,1622,Mysterious lights in the sky
+2001-02-11,Rio de Janeiro,ON,Brazil,light,1656,Mysterious lights in the sky
+2001-02-12,London,NS,Brazil,triangle,3199,Mysterious lights in the sky
+2001-02-13,Paris,NY,Mexico,fireball,1279,Mysterious lights in the sky
+2001-02-14,Toronto,FL,UK,light,695,Mysterious lights in the sky
+2001-02-15,Rio de Janeiro,NY,UK,cigar,3088,Mysterious lights in the sky
+2001-02-16,Paris,ON,Canada,rectangle,2525,Mysterious lights in the sky
+2001-02-17,New York,QC,Brazil,unknown,1086,Mysterious lights in the sky
+2001-02-18,Toronto,NY,Canada,fireball,2929,Mysterious lights in the sky
+2001-02-19,New York,FL,Canada,disk,2480,Mysterious lights in the sky
+2001-02-20,Berlin,CA,France,rectangle,1694,Mysterious lights in the sky
+2001-02-21,Los Angeles,NS,Canada,triangle,2316,Mysterious lights in the sky
+2001-02-22,Rio de Janeiro,ON,Germany,light,1059,Mysterious lights in the sky
+2001-02-23,Paris,CA,Australia,cigar,779,Mysterious lights in the sky
+2001-02-24,Los Angeles,CA,USA,disk,494,Mysterious lights in the sky
+2001-02-25,Los Angeles,CA,UK,cigar,1586,Mysterious lights in the sky
+2001-02-26,Paris,TX,Germany,disk,1493,Mysterious lights in the sky
+2001-02-27,Toronto,NS,USA,fireball,1791,Mysterious lights in the sky
+2001-02-28,Rio de Janeiro,QC,Brazil,disk,661,Mysterious lights in the sky
+2001-03-01,Berlin,BC,Brazil,triangle,1349,Mysterious lights in the sky
+2001-03-02,New York,NS,Brazil,triangle,1328,Mysterious lights in the sky
+2001-03-03,London,TX,Germany,circle,1300,Mysterious lights in the sky
+2001-03-04,New York,BC,Germany,triangle,1987,Mysterious lights in the sky
+2001-03-05,London,NS,UK,rectangle,3061,Mysterious lights in the sky
+2001-03-06,New York,CA,Australia,disk,2045,Mysterious lights in the sky
+2001-03-07,Paris,ON,Mexico,triangle,3273,Mysterious lights in the sky
+2001-03-08,Berlin,BC,Canada,fireball,3517,Mysterious lights in the sky
+2001-03-09,Rio de Janeiro,FL,Brazil,cigar,1929,Mysterious lights in the sky
+2001-03-10,London,FL,France,unknown,1348,Mysterious lights in the sky
+2001-03-11,Rio de Janeiro,NY,Australia,cigar,1059,Mysterious lights in the sky
+2001-03-12,Rio de Janeiro,BC,France,circle,977,Mysterious lights in the sky
+2001-03-13,Rio de Janeiro,ON,UK,cigar,482,Mysterious lights in the sky
+2001-03-14,Sydney,QC,UK,disk,728,Mysterious lights in the sky
+2001-03-15,Toronto,TX,UK,circle,2528,Mysterious lights in the sky
+2001-03-16,New York,CA,USA,disk,3137,Mysterious lights in the sky
+2001-03-17,Rio de Janeiro,NY,France,fireball,1032,Mysterious lights in the sky
+2001-03-18,New York,FL,Australia,circle,3373,Mysterious lights in the sky
+2001-03-19,Rio de Janeiro,TX,Mexico,light,343,Mysterious lights in the sky
+2001-03-20,London,TX,Australia,rectangle,3503,Mysterious lights in the sky
+2001-03-21,Toronto,CA,Germany,rectangle,1448,Mysterious lights in the sky
+2001-03-22,Toronto,QC,Germany,disk,2380,Mysterious lights in the sky
+2001-03-23,Paris,QC,Brazil,cigar,2486,Mysterious lights in the sky
+2001-03-24,Sydney,BC,Mexico,unknown,2222,Mysterious lights in the sky
+2001-03-25,Paris,FL,Germany,unknown,2607,Mysterious lights in the sky
+2001-03-26,Paris,QC,UK,light,527,Mysterious lights in the sky
+2001-03-27,Paris,ON,Australia,circle,1897,Mysterious lights in the sky
+2001-03-28,Paris,QC,France,light,659,Mysterious lights in the sky
+2001-03-29,Paris,TX,UK,light,2074,Mysterious lights in the sky
+2001-03-30,Berlin,CA,USA,cigar,820,Mysterious lights in the sky
+2001-03-31,Toronto,ON,Germany,unknown,2653,Mysterious lights in the sky
+2001-04-01,Paris,BC,UK,circle,406,Mysterious lights in the sky
+2001-04-02,Rio de Janeiro,FL,UK,fireball,2280,Mysterious lights in the sky
+2001-04-03,Toronto,BC,USA,cigar,2581,Mysterious lights in the sky
+2001-04-04,Toronto,TX,Canada,light,1574,Mysterious lights in the sky
+2001-04-05,Los Angeles,ON,Australia,light,1812,Mysterious lights in the sky
+2001-04-06,Berlin,ON,France,fireball,505,Mysterious lights in the sky
+2001-04-07,Paris,ON,Brazil,light,179,Mysterious lights in the sky
+2001-04-08,New York,TX,Canada,light,132,Mysterious lights in the sky
+2001-04-09,London,TX,Germany,light,1847,Mysterious lights in the sky
+2001-04-10,Sydney,BC,UK,rectangle,1479,Mysterious lights in the sky
+2001-04-11,Rio de Janeiro,NY,Mexico,cigar,2396,Mysterious lights in the sky
+2001-04-12,New York,BC,USA,triangle,2588,Mysterious lights in the sky
+2001-04-13,Berlin,FL,USA,cigar,772,Mysterious lights in the sky
+2001-04-14,London,CA,Mexico,fireball,1430,Mysterious lights in the sky
+2001-04-15,Berlin,ON,Australia,light,2124,Mysterious lights in the sky
+2001-04-16,Rio de Janeiro,NY,Canada,cigar,579,Mysterious lights in the sky
+2001-04-17,Toronto,CA,Brazil,rectangle,2902,Mysterious lights in the sky
+2001-04-18,London,NY,Australia,unknown,1516,Mysterious lights in the sky
+2001-04-19,Toronto,QC,Mexico,fireball,194,Mysterious lights in the sky
+2001-04-20,Rio de Janeiro,QC,UK,disk,2008,Mysterious lights in the sky
+2001-04-21,New York,NS,Mexico,cigar,1186,Mysterious lights in the sky
+2001-04-22,Rio de Janeiro,QC,Australia,disk,2395,Mysterious lights in the sky
+2001-04-23,New York,BC,France,light,2999,Mysterious lights in the sky
+2001-04-24,London,QC,USA,rectangle,1385,Mysterious lights in the sky
+2001-04-25,London,TX,USA,rectangle,1793,Mysterious lights in the sky
+2001-04-26,Paris,ON,Germany,cigar,1111,Mysterious lights in the sky
+2001-04-27,Berlin,BC,Germany,fireball,3334,Mysterious lights in the sky
+2001-04-28,Paris,CA,Mexico,fireball,2262,Mysterious lights in the sky
+2001-04-29,Berlin,NS,Brazil,rectangle,1937,Mysterious lights in the sky
+2001-04-30,Paris,NS,UK,fireball,2621,Mysterious lights in the sky
+2001-05-01,Toronto,NS,France,rectangle,780,Mysterious lights in the sky
+2001-05-02,London,CA,Canada,cigar,262,Mysterious lights in the sky
+2001-05-03,New York,CA,Australia,triangle,730,Mysterious lights in the sky
+2001-05-04,Berlin,CA,Brazil,rectangle,283,Mysterious lights in the sky
+2001-05-05,Rio de Janeiro,CA,UK,disk,1491,Mysterious lights in the sky
+2001-05-06,Berlin,NS,Germany,fireball,3452,Mysterious lights in the sky
+2001-05-07,New York,NS,Mexico,rectangle,362,Mysterious lights in the sky
+2001-05-08,Paris,NY,Australia,rectangle,3521,Mysterious lights in the sky
+2001-05-09,Berlin,BC,Germany,cigar,441,Mysterious lights in the sky
+2001-05-10,Sydney,ON,Mexico,fireball,2141,Mysterious lights in the sky
+2001-05-11,Toronto,QC,Australia,triangle,1645,Mysterious lights in the sky
+2001-05-12,London,QC,Canada,cigar,2801,Mysterious lights in the sky
+2001-05-13,New York,TX,UK,triangle,867,Mysterious lights in the sky
+2001-05-14,London,NS,Australia,unknown,1448,Mysterious lights in the sky
+2001-05-15,Sydney,TX,France,cigar,142,Mysterious lights in the sky
+2001-05-16,Berlin,BC,Brazil,fireball,1315,Mysterious lights in the sky
+2001-05-17,Berlin,BC,USA,circle,1456,Mysterious lights in the sky
+2001-05-18,Rio de Janeiro,TX,France,fireball,2797,Mysterious lights in the sky
+2001-05-19,Sydney,NS,France,fireball,1876,Mysterious lights in the sky
+2001-05-20,New York,TX,Brazil,triangle,1848,Mysterious lights in the sky
+2001-05-21,Rio de Janeiro,QC,USA,triangle,1713,Mysterious lights in the sky
+2001-05-22,Toronto,NY,France,fireball,2701,Mysterious lights in the sky
+2001-05-23,Rio de Janeiro,QC,Australia,fireball,701,Mysterious lights in the sky
+2001-05-24,Los Angeles,FL,Australia,fireball,998,Mysterious lights in the sky
+2001-05-25,New York,NS,Australia,triangle,2097,Mysterious lights in the sky
+2001-05-26,Los Angeles,NS,USA,fireball,1326,Mysterious lights in the sky
+2001-05-27,Sydney,ON,France,fireball,881,Mysterious lights in the sky
+2001-05-28,Paris,CA,Mexico,unknown,1214,Mysterious lights in the sky
+2001-05-29,Los Angeles,FL,USA,light,1160,Mysterious lights in the sky
+2001-05-30,Toronto,BC,Australia,circle,555,Mysterious lights in the sky
+2001-05-31,Rio de Janeiro,NS,Brazil,disk,404,Mysterious lights in the sky
+2001-06-01,Paris,TX,France,circle,892,Mysterious lights in the sky
+2001-06-02,Rio de Janeiro,FL,France,light,2913,Mysterious lights in the sky
+2001-06-03,Los Angeles,ON,Germany,disk,602,Mysterious lights in the sky
+2001-06-04,Rio de Janeiro,BC,Germany,cigar,1831,Mysterious lights in the sky
+2001-06-05,Sydney,CA,Canada,fireball,341,Mysterious lights in the sky
+2001-06-06,Paris,CA,Mexico,light,1969,Mysterious lights in the sky
+2001-06-07,Sydney,ON,Mexico,unknown,704,Mysterious lights in the sky
+2001-06-08,Los Angeles,ON,UK,cigar,318,Mysterious lights in the sky
+2001-06-09,Sydney,TX,Mexico,fireball,2666,Mysterious lights in the sky
+2001-06-10,Toronto,NS,Germany,triangle,1387,Mysterious lights in the sky
+2001-06-11,Los Angeles,CA,USA,rectangle,2430,Mysterious lights in the sky
+2001-06-12,Los Angeles,BC,Mexico,light,2281,Mysterious lights in the sky
+2001-06-13,Los Angeles,FL,Germany,triangle,1801,Mysterious lights in the sky
+2001-06-14,New York,BC,Canada,light,1368,Mysterious lights in the sky
+2001-06-15,Rio de Janeiro,NY,France,unknown,1573,Mysterious lights in the sky
+2001-06-16,New York,NY,Mexico,light,817,Mysterious lights in the sky
+2001-06-17,New York,ON,Canada,triangle,553,Mysterious lights in the sky
+2001-06-18,Toronto,TX,France,unknown,856,Mysterious lights in the sky
+2001-06-19,Paris,NY,Brazil,disk,1813,Mysterious lights in the sky
+2001-06-20,Rio de Janeiro,CA,Brazil,circle,2867,Mysterious lights in the sky
+2001-06-21,Sydney,BC,France,fireball,183,Mysterious lights in the sky
+2001-06-22,Berlin,BC,Mexico,light,3113,Mysterious lights in the sky
+2001-06-23,Los Angeles,ON,UK,fireball,1575,Mysterious lights in the sky
+2001-06-24,Sydney,NS,Germany,rectangle,397,Mysterious lights in the sky
+2001-06-25,Los Angeles,NS,USA,triangle,1728,Mysterious lights in the sky
+2001-06-26,Toronto,FL,USA,fireball,2827,Mysterious lights in the sky
+2001-06-27,Los Angeles,ON,Australia,triangle,1518,Mysterious lights in the sky
+2001-06-28,New York,QC,France,fireball,907,Mysterious lights in the sky
+2001-06-29,Rio de Janeiro,FL,USA,circle,1357,Mysterious lights in the sky
+2001-06-30,Berlin,QC,Mexico,circle,2175,Mysterious lights in the sky
+2001-07-01,London,NS,UK,unknown,1,Mysterious lights in the sky
+2001-07-02,Los Angeles,ON,France,circle,3240,Mysterious lights in the sky
+2001-07-03,Sydney,QC,UK,unknown,19,Mysterious lights in the sky
+2001-07-04,New York,ON,Mexico,circle,3404,Mysterious lights in the sky
+2001-07-05,London,ON,USA,circle,584,Mysterious lights in the sky
+2001-07-06,Berlin,NS,USA,circle,456,Mysterious lights in the sky
+2001-07-07,London,FL,Australia,triangle,3005,Mysterious lights in the sky
+2001-07-08,New York,FL,USA,light,2037,Mysterious lights in the sky
+2001-07-09,Rio de Janeiro,ON,France,unknown,1133,Mysterious lights in the sky
+2001-07-10,Rio de Janeiro,NY,Mexico,fireball,3340,Mysterious lights in the sky
+2001-07-11,Paris,TX,Brazil,circle,2493,Mysterious lights in the sky
+2001-07-12,Rio de Janeiro,NS,Mexico,triangle,3312,Mysterious lights in the sky
+2001-07-13,Paris,TX,France,triangle,1953,Mysterious lights in the sky
+2001-07-14,London,TX,France,triangle,3373,Mysterious lights in the sky
+2001-07-15,Toronto,FL,Australia,unknown,2650,Mysterious lights in the sky
+2001-07-16,Sydney,FL,Australia,light,2151,Mysterious lights in the sky
+2001-07-17,Sydney,NY,USA,unknown,988,Mysterious lights in the sky
+2001-07-18,London,TX,Canada,fireball,3322,Mysterious lights in the sky
+2001-07-19,Los Angeles,TX,Mexico,light,3525,Mysterious lights in the sky
+2001-07-20,Los Angeles,ON,Mexico,disk,520,Mysterious lights in the sky
+2001-07-21,Rio de Janeiro,FL,Canada,cigar,3225,Mysterious lights in the sky
+2001-07-22,Sydney,TX,Australia,triangle,859,Mysterious lights in the sky
+2001-07-23,Sydney,BC,USA,unknown,174,Mysterious lights in the sky
+2001-07-24,Paris,NY,Canada,disk,1367,Mysterious lights in the sky
+2001-07-25,Toronto,QC,USA,rectangle,3053,Mysterious lights in the sky
+2001-07-26,New York,BC,USA,unknown,2479,Mysterious lights in the sky
+2001-07-27,Los Angeles,BC,USA,circle,727,Mysterious lights in the sky
+2001-07-28,Sydney,QC,Germany,cigar,1711,Mysterious lights in the sky
+2001-07-29,Paris,NS,France,circle,1876,Mysterious lights in the sky
+2001-07-30,Berlin,NS,USA,light,2898,Mysterious lights in the sky
+2001-07-31,Paris,NY,Germany,cigar,1682,Mysterious lights in the sky
+2001-08-01,Los Angeles,BC,Australia,unknown,1348,Mysterious lights in the sky
+2001-08-02,Los Angeles,TX,Canada,fireball,990,Mysterious lights in the sky
+2001-08-03,Paris,FL,France,disk,2687,Mysterious lights in the sky
+2001-08-04,New York,NY,Brazil,fireball,420,Mysterious lights in the sky
+2001-08-05,London,ON,Canada,unknown,594,Mysterious lights in the sky
+2001-08-06,Los Angeles,QC,France,light,2533,Mysterious lights in the sky
+2001-08-07,Paris,BC,Brazil,circle,1775,Mysterious lights in the sky
+2001-08-08,Sydney,NY,Canada,cigar,2460,Mysterious lights in the sky
+2001-08-09,Paris,CA,France,fireball,936,Mysterious lights in the sky
+2001-08-10,Toronto,CA,Canada,unknown,1108,Mysterious lights in the sky
+2001-08-11,London,NS,Canada,fireball,1137,Mysterious lights in the sky
+2001-08-12,Berlin,QC,Brazil,unknown,332,Mysterious lights in the sky
+2001-08-13,New York,FL,Canada,circle,3450,Mysterious lights in the sky
+2001-08-14,Rio de Janeiro,TX,Canada,cigar,2703,Mysterious lights in the sky
+2001-08-15,Berlin,FL,Brazil,disk,2089,Mysterious lights in the sky
+2001-08-16,London,FL,Australia,circle,1794,Mysterious lights in the sky
+2001-08-17,London,FL,USA,fireball,959,Mysterious lights in the sky
+2001-08-18,London,QC,Mexico,disk,105,Mysterious lights in the sky
+2001-08-19,Berlin,FL,UK,unknown,202,Mysterious lights in the sky
+2001-08-20,Sydney,ON,Germany,disk,2498,Mysterious lights in the sky
+2001-08-21,London,QC,UK,unknown,1843,Mysterious lights in the sky
+2001-08-22,Paris,ON,UK,circle,1867,Mysterious lights in the sky
+2001-08-23,Berlin,QC,France,fireball,1997,Mysterious lights in the sky
+2001-08-24,Rio de Janeiro,NS,USA,light,1290,Mysterious lights in the sky
+2001-08-25,London,NY,France,fireball,910,Mysterious lights in the sky
+2001-08-26,Paris,CA,USA,unknown,210,Mysterious lights in the sky
+2001-08-27,Sydney,FL,Brazil,triangle,563,Mysterious lights in the sky
+2001-08-28,Toronto,NS,Brazil,cigar,3190,Mysterious lights in the sky
+2001-08-29,Sydney,NY,Mexico,rectangle,2761,Mysterious lights in the sky
+2001-08-30,Rio de Janeiro,CA,USA,light,3449,Mysterious lights in the sky
+2001-08-31,London,BC,Canada,disk,1564,Mysterious lights in the sky
+2001-09-01,Rio de Janeiro,TX,Australia,light,771,Mysterious lights in the sky
+2001-09-02,Berlin,ON,Mexico,cigar,3156,Mysterious lights in the sky
+2001-09-03,Los Angeles,BC,Mexico,disk,2502,Mysterious lights in the sky
+2001-09-04,London,QC,Canada,cigar,2715,Mysterious lights in the sky
+2001-09-05,Los Angeles,CA,Australia,disk,629,Mysterious lights in the sky
+2001-09-06,Paris,BC,France,light,3586,Mysterious lights in the sky
+2001-09-07,Toronto,TX,Australia,disk,1629,Mysterious lights in the sky
+2001-09-08,New York,NS,France,disk,1702,Mysterious lights in the sky
+2001-09-09,Rio de Janeiro,CA,Brazil,triangle,387,Mysterious lights in the sky
+2001-09-10,Sydney,BC,UK,fireball,1936,Mysterious lights in the sky
+2001-09-11,Toronto,ON,Brazil,fireball,3422,Mysterious lights in the sky
+2001-09-12,London,ON,Brazil,rectangle,2344,Mysterious lights in the sky
+2001-09-13,Los Angeles,NY,UK,rectangle,2306,Mysterious lights in the sky
+2001-09-14,Sydney,BC,Australia,unknown,1105,Mysterious lights in the sky
+2001-09-15,Los Angeles,FL,Mexico,unknown,268,Mysterious lights in the sky
+2001-09-16,Berlin,BC,Australia,unknown,2467,Mysterious lights in the sky
+2001-09-17,Los Angeles,NS,France,triangle,2283,Mysterious lights in the sky
+2001-09-18,Berlin,CA,Canada,rectangle,1857,Mysterious lights in the sky
+2001-09-19,Paris,CA,France,cigar,3383,Mysterious lights in the sky
+2001-09-20,Sydney,NS,Canada,unknown,1999,Mysterious lights in the sky
+2001-09-21,Sydney,BC,Brazil,unknown,3034,Mysterious lights in the sky
+2001-09-22,New York,NS,UK,light,1381,Mysterious lights in the sky
+2001-09-23,London,TX,Brazil,circle,1237,Mysterious lights in the sky
+2001-09-24,Berlin,QC,USA,cigar,574,Mysterious lights in the sky
+2001-09-25,New York,NS,Australia,unknown,49,Mysterious lights in the sky
+2001-09-26,Los Angeles,ON,Canada,unknown,1151,Mysterious lights in the sky
+2001-09-27,Los Angeles,NS,France,unknown,223,Mysterious lights in the sky
+2001-09-28,New York,CA,UK,circle,2969,Mysterious lights in the sky
+2001-09-29,Sydney,ON,Canada,circle,3351,Mysterious lights in the sky
+2001-09-30,Los Angeles,CA,France,triangle,1432,Mysterious lights in the sky
+2001-10-01,Rio de Janeiro,NY,Australia,cigar,1529,Mysterious lights in the sky
+2001-10-02,Paris,FL,Brazil,triangle,3366,Mysterious lights in the sky
+2001-10-03,Paris,CA,Australia,disk,1820,Mysterious lights in the sky
+2001-10-04,Rio de Janeiro,ON,Germany,circle,2325,Mysterious lights in the sky
+2001-10-05,New York,NY,USA,light,1462,Mysterious lights in the sky
+2001-10-06,Rio de Janeiro,CA,Germany,rectangle,1131,Mysterious lights in the sky
+2001-10-07,Berlin,TX,UK,light,1682,Mysterious lights in the sky
+2001-10-08,Berlin,NS,Canada,rectangle,2468,Mysterious lights in the sky
+2001-10-09,New York,FL,UK,circle,2659,Mysterious lights in the sky
+2001-10-10,Rio de Janeiro,CA,Brazil,circle,3501,Mysterious lights in the sky
+2001-10-11,Berlin,NY,France,circle,375,Mysterious lights in the sky
+2001-10-12,Sydney,TX,Australia,triangle,2121,Mysterious lights in the sky
+2001-10-13,Rio de Janeiro,BC,Germany,cigar,2022,Mysterious lights in the sky
+2001-10-14,Sydney,NY,Mexico,rectangle,1054,Mysterious lights in the sky
+2001-10-15,Berlin,NS,Germany,cigar,3260,Mysterious lights in the sky
+2001-10-16,Paris,NY,Brazil,triangle,3436,Mysterious lights in the sky
+2001-10-17,Berlin,TX,Germany,triangle,1890,Mysterious lights in the sky
+2001-10-18,Sydney,NY,Brazil,fireball,1824,Mysterious lights in the sky
+2001-10-19,Toronto,TX,Mexico,light,1475,Mysterious lights in the sky
+2001-10-20,London,CA,UK,light,2243,Mysterious lights in the sky
+2001-10-21,Los Angeles,QC,Australia,disk,1180,Mysterious lights in the sky
+2001-10-22,Rio de Janeiro,TX,Canada,unknown,3244,Mysterious lights in the sky
+2001-10-23,Toronto,TX,France,triangle,2895,Mysterious lights in the sky
+2001-10-24,Berlin,FL,Canada,rectangle,1065,Mysterious lights in the sky
+2001-10-25,Paris,TX,UK,fireball,3135,Mysterious lights in the sky
+2001-10-26,New York,TX,France,fireball,2071,Mysterious lights in the sky
+2001-10-27,Berlin,BC,Germany,unknown,360,Mysterious lights in the sky
+2001-10-28,Paris,QC,Mexico,cigar,3147,Mysterious lights in the sky
+2001-10-29,London,CA,Mexico,unknown,2608,Mysterious lights in the sky
+2001-10-30,Berlin,NS,USA,unknown,2720,Mysterious lights in the sky
+2001-10-31,Sydney,FL,UK,unknown,2042,Mysterious lights in the sky
+2001-11-01,New York,BC,UK,light,1142,Mysterious lights in the sky
+2001-11-02,Paris,ON,Australia,triangle,1636,Mysterious lights in the sky
+2001-11-03,Paris,QC,Canada,disk,1404,Mysterious lights in the sky
+2001-11-04,Paris,CA,UK,triangle,1944,Mysterious lights in the sky
+2001-11-05,London,CA,UK,cigar,679,Mysterious lights in the sky
+2001-11-06,Berlin,ON,Germany,circle,3362,Mysterious lights in the sky
+2001-11-07,London,NS,Germany,unknown,2488,Mysterious lights in the sky
+2001-11-08,Rio de Janeiro,TX,France,triangle,2981,Mysterious lights in the sky
+2001-11-09,Los Angeles,BC,Brazil,cigar,7,Mysterious lights in the sky
+2001-11-10,Los Angeles,NY,Brazil,circle,3268,Mysterious lights in the sky
+2001-11-11,Rio de Janeiro,FL,USA,circle,2469,Mysterious lights in the sky
+2001-11-12,Berlin,NY,Brazil,unknown,1592,Mysterious lights in the sky
+2001-11-13,Sydney,ON,Australia,disk,833,Mysterious lights in the sky
+2001-11-14,London,CA,USA,rectangle,3265,Mysterious lights in the sky
+2001-11-15,New York,NS,France,light,2607,Mysterious lights in the sky
+2001-11-16,Paris,CA,Germany,triangle,3220,Mysterious lights in the sky
+2001-11-17,Paris,FL,Brazil,circle,1811,Mysterious lights in the sky
+2001-11-18,Berlin,CA,Canada,triangle,3274,Mysterious lights in the sky
+2001-11-19,Sydney,CA,Germany,rectangle,3516,Mysterious lights in the sky
+2001-11-20,Los Angeles,FL,Mexico,light,914,Mysterious lights in the sky
+2001-11-21,Los Angeles,BC,Australia,rectangle,2012,Mysterious lights in the sky
+2001-11-22,Paris,BC,Germany,light,1443,Mysterious lights in the sky
+2001-11-23,Berlin,FL,Australia,fireball,1451,Mysterious lights in the sky
+2001-11-24,London,NS,Australia,light,3055,Mysterious lights in the sky
+2001-11-25,Los Angeles,ON,Australia,unknown,1503,Mysterious lights in the sky
+2001-11-26,London,QC,France,disk,3547,Mysterious lights in the sky
+2001-11-27,Sydney,CA,Australia,rectangle,126,Mysterious lights in the sky
+2001-11-28,Los Angeles,NS,Australia,circle,2443,Mysterious lights in the sky
+2001-11-29,Los Angeles,CA,Mexico,unknown,817,Mysterious lights in the sky
+2001-11-30,Toronto,QC,Canada,fireball,2929,Mysterious lights in the sky
+2001-12-01,Los Angeles,ON,USA,disk,1830,Mysterious lights in the sky
+2001-12-02,Rio de Janeiro,BC,UK,triangle,576,Mysterious lights in the sky
+2001-12-03,New York,NS,Mexico,unknown,2373,Mysterious lights in the sky
+2001-12-04,Rio de Janeiro,TX,USA,rectangle,1416,Mysterious lights in the sky
+2001-12-05,Berlin,TX,Australia,cigar,930,Mysterious lights in the sky
+2001-12-06,Berlin,QC,Canada,cigar,1464,Mysterious lights in the sky
+2001-12-07,London,TX,Germany,circle,3276,Mysterious lights in the sky
+2001-12-08,Rio de Janeiro,BC,Canada,light,3558,Mysterious lights in the sky
+2001-12-09,Rio de Janeiro,QC,Mexico,circle,833,Mysterious lights in the sky
+2001-12-10,Rio de Janeiro,BC,Australia,cigar,1055,Mysterious lights in the sky
+2001-12-11,Sydney,ON,Canada,triangle,3460,Mysterious lights in the sky
+2001-12-12,Los Angeles,CA,Brazil,fireball,1649,Mysterious lights in the sky
+2001-12-13,New York,ON,Canada,fireball,1901,Mysterious lights in the sky
+2001-12-14,London,ON,Australia,rectangle,1458,Mysterious lights in the sky
+2001-12-15,Rio de Janeiro,BC,France,fireball,2885,Mysterious lights in the sky
+2001-12-16,Rio de Janeiro,QC,Brazil,rectangle,2974,Mysterious lights in the sky
+2001-12-17,Toronto,QC,Canada,unknown,1400,Mysterious lights in the sky
+2001-12-18,London,TX,UK,rectangle,3416,Mysterious lights in the sky
+2001-12-19,Rio de Janeiro,NY,UK,unknown,443,Mysterious lights in the sky
+2001-12-20,London,CA,Canada,rectangle,2123,Mysterious lights in the sky
+2001-12-21,Los Angeles,BC,France,cigar,557,Mysterious lights in the sky
+2001-12-22,Toronto,TX,Germany,cigar,1179,Mysterious lights in the sky
+2001-12-23,London,NS,Australia,light,3502,Mysterious lights in the sky
+2001-12-24,New York,NY,UK,unknown,2038,Mysterious lights in the sky
+2001-12-25,New York,NY,Germany,disk,363,Mysterious lights in the sky
+2001-12-26,Berlin,BC,Canada,unknown,2496,Mysterious lights in the sky
+2001-12-27,Toronto,FL,Mexico,rectangle,1258,Mysterious lights in the sky
+2001-12-28,Toronto,CA,Germany,rectangle,1842,Mysterious lights in the sky
+2001-12-29,Berlin,NY,Brazil,disk,2310,Mysterious lights in the sky
+2001-12-30,London,BC,USA,circle,1851,Mysterious lights in the sky
+2001-12-31,Toronto,BC,UK,rectangle,2173,Mysterious lights in the sky
+2002-01-01,New York,TX,Canada,light,911,Mysterious lights in the sky
+2002-01-02,New York,NS,Mexico,fireball,245,Mysterious lights in the sky
+2002-01-03,Rio de Janeiro,FL,Australia,fireball,542,Mysterious lights in the sky
+2002-01-04,Los Angeles,CA,Mexico,triangle,2533,Mysterious lights in the sky
+2002-01-05,Toronto,QC,France,triangle,2170,Mysterious lights in the sky
+2002-01-06,London,ON,Brazil,fireball,2173,Mysterious lights in the sky
+2002-01-07,Berlin,NS,Canada,fireball,1573,Mysterious lights in the sky
+2002-01-08,Berlin,NS,Australia,cigar,2218,Mysterious lights in the sky
+2002-01-09,London,TX,France,light,124,Mysterious lights in the sky
+2002-01-10,Sydney,QC,France,disk,3107,Mysterious lights in the sky
+2002-01-11,Paris,NY,Canada,triangle,3159,Mysterious lights in the sky
+2002-01-12,Los Angeles,NY,Brazil,cigar,2694,Mysterious lights in the sky
+2002-01-13,Berlin,TX,Germany,cigar,1732,Mysterious lights in the sky
+2002-01-14,Toronto,BC,Germany,disk,786,Mysterious lights in the sky
+2002-01-15,Los Angeles,NY,France,cigar,2044,Mysterious lights in the sky
+2002-01-16,Toronto,FL,Germany,unknown,2249,Mysterious lights in the sky
+2002-01-17,Sydney,CA,USA,light,2417,Mysterious lights in the sky
+2002-01-18,New York,NS,France,fireball,797,Mysterious lights in the sky
+2002-01-19,Los Angeles,NS,France,rectangle,77,Mysterious lights in the sky
+2002-01-20,Rio de Janeiro,FL,Australia,disk,59,Mysterious lights in the sky
+2002-01-21,Berlin,QC,Germany,fireball,2479,Mysterious lights in the sky
+2002-01-22,Los Angeles,NY,Brazil,fireball,2686,Mysterious lights in the sky
+2002-01-23,Los Angeles,NS,France,circle,1524,Mysterious lights in the sky
+2002-01-24,Los Angeles,ON,Mexico,unknown,1937,Mysterious lights in the sky
+2002-01-25,Paris,QC,Brazil,disk,2157,Mysterious lights in the sky
+2002-01-26,Los Angeles,CA,USA,cigar,3056,Mysterious lights in the sky
+2002-01-27,Toronto,CA,Australia,rectangle,1302,Mysterious lights in the sky
+2002-01-28,New York,NS,Canada,disk,68,Mysterious lights in the sky
+2002-01-29,Sydney,TX,Brazil,cigar,3141,Mysterious lights in the sky
+2002-01-30,London,QC,France,fireball,3237,Mysterious lights in the sky
+2002-01-31,Los Angeles,NS,USA,rectangle,3561,Mysterious lights in the sky
+2002-02-01,Berlin,TX,UK,cigar,2353,Mysterious lights in the sky
+2002-02-02,Los Angeles,NS,USA,light,1933,Mysterious lights in the sky
+2002-02-03,Berlin,ON,USA,cigar,2722,Mysterious lights in the sky
+2002-02-04,Toronto,QC,Australia,circle,365,Mysterious lights in the sky
+2002-02-05,Berlin,BC,Canada,unknown,821,Mysterious lights in the sky
+2002-02-06,Rio de Janeiro,CA,UK,fireball,1403,Mysterious lights in the sky
+2002-02-07,London,NS,Germany,cigar,2391,Mysterious lights in the sky
+2002-02-08,New York,ON,Germany,unknown,947,Mysterious lights in the sky
+2002-02-09,Berlin,TX,Brazil,triangle,2947,Mysterious lights in the sky
+2002-02-10,Berlin,TX,USA,triangle,1578,Mysterious lights in the sky
+2002-02-11,New York,CA,Mexico,unknown,1378,Mysterious lights in the sky
+2002-02-12,London,FL,Australia,unknown,1440,Mysterious lights in the sky
+2002-02-13,Los Angeles,NS,Mexico,circle,3181,Mysterious lights in the sky
+2002-02-14,Berlin,QC,Australia,light,762,Mysterious lights in the sky
+2002-02-15,New York,NY,Germany,fireball,3569,Mysterious lights in the sky
+2002-02-16,Rio de Janeiro,TX,Brazil,disk,341,Mysterious lights in the sky
+2002-02-17,Rio de Janeiro,QC,Brazil,circle,2990,Mysterious lights in the sky
+2002-02-18,Toronto,QC,Brazil,light,383,Mysterious lights in the sky
+2002-02-19,New York,BC,UK,unknown,1004,Mysterious lights in the sky
+2002-02-20,Toronto,QC,Canada,disk,1557,Mysterious lights in the sky
+2002-02-21,Rio de Janeiro,QC,UK,unknown,300,Mysterious lights in the sky
+2002-02-22,London,BC,France,unknown,139,Mysterious lights in the sky
+2002-02-23,Los Angeles,TX,France,triangle,359,Mysterious lights in the sky
+2002-02-24,New York,QC,Mexico,triangle,836,Mysterious lights in the sky
+2002-02-25,Sydney,FL,Canada,disk,1523,Mysterious lights in the sky
+2002-02-26,Rio de Janeiro,FL,Germany,circle,3457,Mysterious lights in the sky
+2002-02-27,Rio de Janeiro,ON,Canada,triangle,1628,Mysterious lights in the sky
+2002-02-28,Sydney,BC,Australia,fireball,1983,Mysterious lights in the sky
+2002-03-01,Paris,ON,France,unknown,1304,Mysterious lights in the sky
+2002-03-02,Rio de Janeiro,BC,USA,rectangle,2531,Mysterious lights in the sky
+2002-03-03,Berlin,NS,USA,cigar,909,Mysterious lights in the sky
+2002-03-04,London,NS,Germany,disk,1135,Mysterious lights in the sky
+2002-03-05,New York,QC,Australia,disk,2914,Mysterious lights in the sky
+2002-03-06,Sydney,NY,Mexico,triangle,2187,Mysterious lights in the sky
+2002-03-07,Berlin,NS,UK,circle,996,Mysterious lights in the sky
+2002-03-08,Sydney,NY,Australia,unknown,2483,Mysterious lights in the sky
+2002-03-09,New York,NS,USA,fireball,2557,Mysterious lights in the sky
+2002-03-10,Toronto,CA,USA,circle,2321,Mysterious lights in the sky
+2002-03-11,New York,NS,Mexico,light,3171,Mysterious lights in the sky
+2002-03-12,Paris,ON,France,light,2152,Mysterious lights in the sky
+2002-03-13,New York,TX,Australia,rectangle,1238,Mysterious lights in the sky
+2002-03-14,New York,QC,Australia,triangle,1785,Mysterious lights in the sky
+2002-03-15,Paris,ON,USA,triangle,2810,Mysterious lights in the sky
+2002-03-16,London,TX,UK,triangle,2835,Mysterious lights in the sky
+2002-03-17,Rio de Janeiro,FL,Germany,rectangle,165,Mysterious lights in the sky
+2002-03-18,New York,ON,Brazil,light,999,Mysterious lights in the sky
+2002-03-19,Paris,FL,Germany,circle,2568,Mysterious lights in the sky
+2002-03-20,Berlin,NY,Australia,rectangle,1308,Mysterious lights in the sky
+2002-03-21,Toronto,NY,Germany,rectangle,2565,Mysterious lights in the sky
+2002-03-22,Toronto,CA,USA,circle,657,Mysterious lights in the sky
+2002-03-23,New York,NS,USA,triangle,2661,Mysterious lights in the sky
+2002-03-24,London,ON,Mexico,fireball,2212,Mysterious lights in the sky
+2002-03-25,London,FL,Australia,circle,1910,Mysterious lights in the sky
+2002-03-26,Berlin,TX,Mexico,light,2047,Mysterious lights in the sky
+2002-03-27,New York,NY,Australia,disk,2112,Mysterious lights in the sky
+2002-03-28,Toronto,NS,Brazil,unknown,3163,Mysterious lights in the sky
+2002-03-29,London,NY,Brazil,disk,1141,Mysterious lights in the sky
+2002-03-30,New York,TX,France,cigar,1890,Mysterious lights in the sky
+2002-03-31,Sydney,NS,Australia,cigar,267,Mysterious lights in the sky
+2002-04-01,London,NS,UK,rectangle,1846,Mysterious lights in the sky
+2002-04-02,Paris,FL,Germany,unknown,1709,Mysterious lights in the sky
+2002-04-03,Sydney,FL,Australia,disk,3212,Mysterious lights in the sky
+2002-04-04,Rio de Janeiro,ON,Canada,fireball,2294,Mysterious lights in the sky
+2002-04-05,London,ON,France,triangle,2443,Mysterious lights in the sky
+2002-04-06,Toronto,BC,Canada,light,1511,Mysterious lights in the sky
+2002-04-07,Los Angeles,QC,USA,cigar,476,Mysterious lights in the sky
+2002-04-08,Sydney,BC,Brazil,fireball,3589,Mysterious lights in the sky
+2002-04-09,Rio de Janeiro,CA,Germany,light,977,Mysterious lights in the sky
+2002-04-10,Berlin,NY,Australia,light,1208,Mysterious lights in the sky
+2002-04-11,Berlin,ON,Canada,triangle,1044,Mysterious lights in the sky
+2002-04-12,Toronto,FL,Germany,unknown,1961,Mysterious lights in the sky
+2002-04-13,London,TX,USA,rectangle,558,Mysterious lights in the sky
+2002-04-14,New York,FL,Brazil,disk,1018,Mysterious lights in the sky
+2002-04-15,London,NY,UK,triangle,3596,Mysterious lights in the sky
+2002-04-16,Toronto,BC,France,fireball,1606,Mysterious lights in the sky
+2002-04-17,Berlin,FL,Germany,rectangle,883,Mysterious lights in the sky
+2002-04-18,London,QC,Germany,fireball,2195,Mysterious lights in the sky
+2002-04-19,Berlin,CA,UK,rectangle,666,Mysterious lights in the sky
+2002-04-20,Sydney,NY,Germany,unknown,3376,Mysterious lights in the sky
+2002-04-21,Rio de Janeiro,BC,USA,cigar,2668,Mysterious lights in the sky
+2002-04-22,New York,QC,USA,fireball,1772,Mysterious lights in the sky
+2002-04-23,Sydney,TX,UK,triangle,2868,Mysterious lights in the sky
+2002-04-24,Berlin,BC,France,rectangle,864,Mysterious lights in the sky
+2002-04-25,Berlin,NS,Australia,rectangle,582,Mysterious lights in the sky
+2002-04-26,Los Angeles,QC,Canada,light,3071,Mysterious lights in the sky
+2002-04-27,Los Angeles,QC,Australia,light,695,Mysterious lights in the sky
+2002-04-28,Sydney,CA,Germany,circle,1252,Mysterious lights in the sky
+2002-04-29,Paris,NY,Canada,fireball,3174,Mysterious lights in the sky
+2002-04-30,Sydney,TX,Mexico,light,1611,Mysterious lights in the sky
+2002-05-01,Los Angeles,CA,UK,circle,3489,Mysterious lights in the sky
+2002-05-02,Berlin,BC,UK,cigar,1240,Mysterious lights in the sky
+2002-05-03,Toronto,CA,France,cigar,2455,Mysterious lights in the sky
+2002-05-04,Sydney,QC,Canada,light,399,Mysterious lights in the sky
+2002-05-05,Berlin,NY,USA,fireball,1947,Mysterious lights in the sky
+2002-05-06,Toronto,ON,Canada,rectangle,715,Mysterious lights in the sky
+2002-05-07,Toronto,CA,Germany,disk,704,Mysterious lights in the sky
+2002-05-08,Los Angeles,NS,USA,unknown,2809,Mysterious lights in the sky
+2002-05-09,Sydney,CA,Brazil,fireball,2547,Mysterious lights in the sky
+2002-05-10,London,BC,Brazil,unknown,3537,Mysterious lights in the sky
+2002-05-11,New York,BC,Mexico,triangle,1715,Mysterious lights in the sky
+2002-05-12,Los Angeles,TX,Brazil,cigar,1973,Mysterious lights in the sky
+2002-05-13,Los Angeles,BC,UK,light,3022,Mysterious lights in the sky
+2002-05-14,London,FL,Canada,light,82,Mysterious lights in the sky
+2002-05-15,New York,NY,Brazil,unknown,604,Mysterious lights in the sky
+2002-05-16,Berlin,NY,Australia,rectangle,1971,Mysterious lights in the sky
+2002-05-17,Paris,ON,France,unknown,1711,Mysterious lights in the sky
+2002-05-18,Sydney,ON,Australia,triangle,2047,Mysterious lights in the sky
+2002-05-19,Paris,NY,Brazil,rectangle,2820,Mysterious lights in the sky
+2002-05-20,Berlin,NS,Mexico,triangle,903,Mysterious lights in the sky
+2002-05-21,Rio de Janeiro,ON,France,disk,365,Mysterious lights in the sky
+2002-05-22,Los Angeles,TX,Germany,cigar,163,Mysterious lights in the sky
+2002-05-23,New York,BC,Australia,light,3120,Mysterious lights in the sky
+2002-05-24,Los Angeles,NY,Mexico,light,2559,Mysterious lights in the sky
+2002-05-25,Toronto,QC,Canada,disk,3401,Mysterious lights in the sky
+2002-05-26,Los Angeles,ON,Canada,circle,1864,Mysterious lights in the sky
+2002-05-27,Los Angeles,NY,Australia,cigar,116,Mysterious lights in the sky
+2002-05-28,Berlin,FL,Brazil,rectangle,2989,Mysterious lights in the sky
+2002-05-29,Berlin,CA,Mexico,disk,2385,Mysterious lights in the sky
+2002-05-30,Berlin,BC,Canada,rectangle,881,Mysterious lights in the sky
+2002-05-31,Paris,NY,Germany,unknown,2785,Mysterious lights in the sky
+2002-06-01,Toronto,CA,USA,fireball,840,Mysterious lights in the sky
+2002-06-02,Rio de Janeiro,ON,Brazil,light,2195,Mysterious lights in the sky
+2002-06-03,Rio de Janeiro,CA,Mexico,rectangle,1347,Mysterious lights in the sky
+2002-06-04,Berlin,BC,Germany,triangle,2491,Mysterious lights in the sky
+2002-06-05,New York,NY,Mexico,rectangle,2885,Mysterious lights in the sky
+2002-06-06,Paris,FL,France,fireball,1037,Mysterious lights in the sky
+2002-06-07,London,NS,Germany,cigar,943,Mysterious lights in the sky
+2002-06-08,New York,ON,Brazil,light,3566,Mysterious lights in the sky
+2002-06-09,Sydney,NY,France,unknown,1725,Mysterious lights in the sky
+2002-06-10,Sydney,BC,Brazil,disk,2335,Mysterious lights in the sky
+2002-06-11,New York,ON,Canada,unknown,2768,Mysterious lights in the sky
+2002-06-12,Berlin,TX,USA,fireball,1138,Mysterious lights in the sky
+2002-06-13,London,CA,Brazil,light,2528,Mysterious lights in the sky
+2002-06-14,London,NS,Brazil,rectangle,22,Mysterious lights in the sky
+2002-06-15,Paris,BC,Canada,cigar,3421,Mysterious lights in the sky
+2002-06-16,London,TX,UK,circle,1750,Mysterious lights in the sky
+2002-06-17,Sydney,QC,Canada,cigar,683,Mysterious lights in the sky
+2002-06-18,Toronto,NY,France,circle,2954,Mysterious lights in the sky
+2002-06-19,Berlin,FL,Canada,triangle,1834,Mysterious lights in the sky
+2002-06-20,London,ON,Canada,cigar,2368,Mysterious lights in the sky
+2002-06-21,Paris,CA,USA,light,126,Mysterious lights in the sky
+2002-06-22,Sydney,ON,Canada,circle,277,Mysterious lights in the sky
+2002-06-23,Toronto,NS,Mexico,disk,2000,Mysterious lights in the sky
+2002-06-24,Los Angeles,NY,Brazil,light,1228,Mysterious lights in the sky
+2002-06-25,Los Angeles,ON,Mexico,disk,2242,Mysterious lights in the sky
+2002-06-26,Toronto,CA,USA,cigar,696,Mysterious lights in the sky
+2002-06-27,Sydney,NY,Australia,disk,1310,Mysterious lights in the sky
+2002-06-28,Paris,ON,UK,circle,57,Mysterious lights in the sky
+2002-06-29,Toronto,FL,Mexico,light,3375,Mysterious lights in the sky
+2002-06-30,Berlin,BC,USA,rectangle,3235,Mysterious lights in the sky
+2002-07-01,Berlin,NY,France,fireball,19,Mysterious lights in the sky
+2002-07-02,Los Angeles,BC,Australia,circle,3442,Mysterious lights in the sky
+2002-07-03,London,QC,USA,circle,2312,Mysterious lights in the sky
+2002-07-04,Paris,NY,USA,rectangle,2842,Mysterious lights in the sky
+2002-07-05,Los Angeles,FL,UK,light,113,Mysterious lights in the sky
+2002-07-06,London,BC,Brazil,light,3560,Mysterious lights in the sky
+2002-07-07,London,TX,Mexico,unknown,3399,Mysterious lights in the sky
+2002-07-08,Rio de Janeiro,CA,France,cigar,542,Mysterious lights in the sky
+2002-07-09,Berlin,TX,Germany,disk,2695,Mysterious lights in the sky
+2002-07-10,Sydney,ON,Mexico,cigar,579,Mysterious lights in the sky
+2002-07-11,New York,FL,Germany,rectangle,1089,Mysterious lights in the sky
+2002-07-12,Sydney,TX,USA,cigar,3364,Mysterious lights in the sky
+2002-07-13,New York,NY,Canada,rectangle,25,Mysterious lights in the sky
+2002-07-14,Toronto,ON,France,light,1573,Mysterious lights in the sky
+2002-07-15,Berlin,ON,Australia,disk,2049,Mysterious lights in the sky
+2002-07-16,London,TX,Canada,cigar,2959,Mysterious lights in the sky
+2002-07-17,Paris,QC,Canada,circle,1573,Mysterious lights in the sky
+2002-07-18,New York,TX,Mexico,triangle,141,Mysterious lights in the sky
+2002-07-19,Sydney,QC,France,unknown,1768,Mysterious lights in the sky
+2002-07-20,London,FL,Brazil,fireball,648,Mysterious lights in the sky
+2002-07-21,New York,CA,USA,circle,2236,Mysterious lights in the sky
+2002-07-22,New York,TX,USA,light,3200,Mysterious lights in the sky
+2002-07-23,Rio de Janeiro,NS,USA,fireball,201,Mysterious lights in the sky
+2002-07-24,New York,QC,USA,triangle,3199,Mysterious lights in the sky
+2002-07-25,Paris,TX,Mexico,triangle,257,Mysterious lights in the sky
+2002-07-26,Berlin,BC,Germany,disk,547,Mysterious lights in the sky
+2002-07-27,Paris,NY,USA,fireball,2242,Mysterious lights in the sky
+2002-07-28,Los Angeles,NS,Germany,disk,2751,Mysterious lights in the sky
+2002-07-29,London,NS,Germany,circle,3176,Mysterious lights in the sky
+2002-07-30,Berlin,QC,Brazil,rectangle,3337,Mysterious lights in the sky
+2002-07-31,Rio de Janeiro,BC,USA,rectangle,802,Mysterious lights in the sky
+2002-08-01,Berlin,BC,UK,rectangle,942,Mysterious lights in the sky
+2002-08-02,Berlin,ON,Australia,fireball,3456,Mysterious lights in the sky
+2002-08-03,Sydney,QC,Canada,rectangle,3332,Mysterious lights in the sky
+2002-08-04,Berlin,CA,Germany,circle,414,Mysterious lights in the sky
+2002-08-05,Rio de Janeiro,NY,France,disk,2015,Mysterious lights in the sky
+2002-08-06,Paris,FL,France,fireball,1382,Mysterious lights in the sky
+2002-08-07,Berlin,NS,Australia,disk,1099,Mysterious lights in the sky
+2002-08-08,Toronto,FL,France,fireball,3427,Mysterious lights in the sky
+2002-08-09,London,TX,UK,disk,910,Mysterious lights in the sky
+2002-08-10,Berlin,TX,France,triangle,188,Mysterious lights in the sky
+2002-08-11,London,FL,Canada,disk,2016,Mysterious lights in the sky
+2002-08-12,Toronto,TX,Canada,rectangle,1314,Mysterious lights in the sky
+2002-08-13,Toronto,CA,Germany,triangle,2093,Mysterious lights in the sky
+2002-08-14,London,BC,USA,disk,2131,Mysterious lights in the sky
+2002-08-15,New York,TX,Brazil,fireball,1147,Mysterious lights in the sky
+2002-08-16,Los Angeles,ON,UK,fireball,358,Mysterious lights in the sky
+2002-08-17,Sydney,TX,Germany,unknown,1552,Mysterious lights in the sky
+2002-08-18,New York,NY,UK,fireball,1090,Mysterious lights in the sky
+2002-08-19,New York,CA,USA,light,2984,Mysterious lights in the sky
+2002-08-20,Paris,NY,Mexico,circle,1681,Mysterious lights in the sky
+2002-08-21,Sydney,NY,France,fireball,2423,Mysterious lights in the sky
+2002-08-22,Sydney,ON,France,triangle,162,Mysterious lights in the sky
+2002-08-23,New York,CA,Brazil,unknown,3452,Mysterious lights in the sky
+2002-08-24,Berlin,CA,USA,fireball,3430,Mysterious lights in the sky
+2002-08-25,Paris,QC,Germany,light,3260,Mysterious lights in the sky
+2002-08-26,Paris,CA,Brazil,rectangle,2370,Mysterious lights in the sky
+2002-08-27,Toronto,CA,USA,triangle,450,Mysterious lights in the sky
+2002-08-28,Rio de Janeiro,CA,Australia,light,1498,Mysterious lights in the sky
+2002-08-29,Sydney,ON,Canada,rectangle,1037,Mysterious lights in the sky
+2002-08-30,New York,TX,Brazil,cigar,2232,Mysterious lights in the sky
+2002-08-31,Toronto,QC,Brazil,cigar,2159,Mysterious lights in the sky
+2002-09-01,London,NY,Germany,triangle,1951,Mysterious lights in the sky
+2002-09-02,Los Angeles,CA,UK,disk,2556,Mysterious lights in the sky
+2002-09-03,Rio de Janeiro,NS,Australia,circle,1314,Mysterious lights in the sky
+2002-09-04,Rio de Janeiro,TX,Germany,unknown,2343,Mysterious lights in the sky
+2002-09-05,Rio de Janeiro,TX,USA,circle,3523,Mysterious lights in the sky
+2002-09-06,Paris,NY,USA,light,2952,Mysterious lights in the sky
+2002-09-07,London,ON,USA,rectangle,1239,Mysterious lights in the sky
+2002-09-08,Rio de Janeiro,FL,Mexico,circle,974,Mysterious lights in the sky
+2002-09-09,London,FL,USA,rectangle,632,Mysterious lights in the sky
+2002-09-10,Berlin,TX,UK,rectangle,1591,Mysterious lights in the sky
+2002-09-11,Rio de Janeiro,BC,Australia,light,1051,Mysterious lights in the sky
+2002-09-12,Los Angeles,BC,France,light,2781,Mysterious lights in the sky
+2002-09-13,London,NY,Canada,light,3303,Mysterious lights in the sky
+2002-09-14,London,FL,UK,circle,1589,Mysterious lights in the sky
+2002-09-15,Los Angeles,TX,UK,cigar,2369,Mysterious lights in the sky
+2002-09-16,Rio de Janeiro,ON,Mexico,light,2961,Mysterious lights in the sky
+2002-09-17,Los Angeles,FL,France,unknown,3305,Mysterious lights in the sky
+2002-09-18,London,TX,France,circle,1694,Mysterious lights in the sky
+2002-09-19,Los Angeles,TX,Canada,light,437,Mysterious lights in the sky
+2002-09-20,London,CA,Canada,fireball,2829,Mysterious lights in the sky
+2002-09-21,London,ON,France,rectangle,1557,Mysterious lights in the sky
+2002-09-22,Berlin,CA,USA,unknown,3475,Mysterious lights in the sky
+2002-09-23,New York,NY,UK,light,1077,Mysterious lights in the sky
+2002-09-24,London,CA,Germany,triangle,3385,Mysterious lights in the sky
+2002-09-25,Rio de Janeiro,NS,Canada,rectangle,1305,Mysterious lights in the sky
+2002-09-26,Toronto,CA,Mexico,rectangle,2774,Mysterious lights in the sky
